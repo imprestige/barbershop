@@ -1,0 +1,151 @@
+*{
+    /* font-family: "Gruppo", sans-serif; */
+  font-family: "M PLUS Rounded 1c", sans-serif;
+    padding: 0;
+    margin: 0;
+    color: white;
+    scroll-behavior: smooth;
+}
+header {
+    position: sticky;
+    height: 124px;
+        top: 0;
+    background-color: rgb(12, 12, 12);
+}
+header div {
+    float: right;
+    margin-right: 80px;
+}
+header div a {
+  position: relative; 
+  padding: 5px;
+}
+
+header div a::before {
+  content: "";
+  position: absolute;
+  
+  left: 0;
+  width: 0; 
+  bottom: 5px;
+  height: 2px;
+  background-color: rgb(255, 255, 255);
+  transition: 0.2s;
+}
+
+header div a:hover::before {
+  width: 100%;
+}
+header a {
+    float: right;
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+    margin-top: 50px;
+}
+header #log {
+    margin-top: 45px;
+    margin-right: 80px;
+    padding: 10px;
+    background-color: rgb(116, 83, 40);
+    border-radius: 25px;
+}
+
+
+body{
+    background-color: rgb(12, 12, 12);
+}
+header img {
+    margin-left: 80px;
+    width: 20%;
+}
+
+nav div{
+    background-image:url(img/1.avif);
+    background-size: cover;
+    background-repeat: no-repeat;    
+    /* background-attachment: fixed; */
+    height: 390px;
+    width: 950px;
+    margin: 0 auto;
+    color: white;
+    padding: 20px;
+    font-size: 200%;
+    border-radius: 20px;
+    
+}
+nav button {
+    color: white;
+    border: none;
+    padding: 10px 40px 10px 40px;
+    background-color: rgb(116, 83, 40);
+    border-radius: 50px;
+    cursor: pointer;
+}
+nav p {
+    margin-top: -30px;
+    font-size: 70%;
+}
+aside {
+    padding: 50px;
+}
+aside h3 {
+    margin-left: 350px;
+}
+aside #conteiner {
+  display: flex;
+  justify-content: center;
+}
+aside #conteiner div {
+    padding-top: 30px;
+    text-align: center;
+    background-color: rgb(21, 21, 21);
+    width: 250px;
+    height: 100px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+aside #conteiner div:hover {
+    background-color: rgb(15, 15, 15);
+    transition: 0.2s;
+}
+aside #conteiner img {
+    padding-right: 10px;
+    height: 15%;
+}
+aside #conteiner svg {
+    color: rgb(116, 83, 40);   
+    padding-right: 20px;
+}
+aside #conteiner hr{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    color:rgb(40, 37, 34) ;
+    width: 80%;
+    margin-left: 10%;
+}
+main h3 {
+    margin-left: 350px;
+}
+main {
+    padding: 50px;
+}
+main #conteiner2 {
+  display: flex;
+  justify-content: center;   
+}
+main #conteiner2 div {
+    margin: 10px;
+    text-align: center;
+}
+main #conteiner2 div img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+footer p{
+    margin-left: 400px;
+}
